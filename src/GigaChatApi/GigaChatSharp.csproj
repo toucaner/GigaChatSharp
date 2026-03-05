@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>GigaChatSharp</RootNamespace>
+    <AssemblyName>GigaChatSharp</AssemblyName>
+    <PackageId>GigaChatSharp</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>GigaChatSharp</Authors>
+    <Description>Semantic Kernel connector for GigaChat API. Chat completion and streaming.</Description>
+    <PackageTags>gigachat;sber;semantic-kernel;ai;llm;chat</PackageTags>
+    <NoWarn>$(NoWarn);SKEXP0001</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.SemanticKernel" Version="1.45.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="9.0.0" />
+  </ItemGroup>
+
+</Project>
